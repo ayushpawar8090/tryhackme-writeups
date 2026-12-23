@@ -14,7 +14,7 @@ Hands-on penetration testing labs and methodology notes covering Web Exploitatio
 | *Tomghost* | Linux / Web | Ghostcat (CVE-2020-1938), PGP Cracking, GTFOBins (zip) | [View](./linux-privesc/tomghost.md) |
 | *Agent Sudo* | Web / Stego / Linux | User-Agent Spoofing, Hydra, Binwalk, Steghide, Sudo CVE-2019-14287 | [View](./linux-privesc/agent-sudo.md) |
 | *Attacktive Directory* | Active Directory | Kerberos AS-REP Roasting, SMB, DCSync, Pass-the-Hash | [View](./active-directory/attacktive-directory.md) |
-
+| *Wgel CTF* | Web / Linux | HTML Comments, Gobuster, Exposed .ssh/id_rsa, Sudo wget (GTFOBins) | [View](./linux-privesc/wgel-ctf.md) |
 ---
 
 ## 🔗 Connect
